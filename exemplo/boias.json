@@ -1,0 +1,6 @@
+{
+  "buoys": [
+    {"name": "Boia Norte", "lat": -22.9, "lon": -42.0, "tempC": 27.8, "tempBaselineC": 25.6, "ph": 7.92, "waveM": 1.8, "tideM": 0.9, "tideAnomalyM": 0.3, "oxygenMgL": 6.4},
+    {"name": "Boia do Canal", "lat": -23.4, "lon": -44.6, "tempC": 24.9, "tempBaselineC": 24.5, "ph": 8.08, "waveM": 0.7, "tideM": 0.6, "tideAnomalyM": 0.1, "oxygenMgL": 7.1}
+  ]
+}
